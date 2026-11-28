@@ -1,0 +1,15 @@
+{
+  "videos": [
+    {
+      "id": "shah",
+      "title": "Shah",
+      "description": "Test video (H.264 720p + AAC, faststart MP4).",
+      "durationSec": 348.92,
+      "width": 1280,
+      "height": 720,
+      "tags": ["mp4", "test"],
+      "source": { "type": "file", "key": "videos/shah.mp4", "mimeType": "video/mp4" },
+      "poster": { "type": "file", "key": "posters/shah.jpg", "mimeType": "image/jpeg" }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Render Blueprint (https://render.com/docs/blueprint-spec). Free plan: sleeps after ~15 min idle,
+# first request after that takes ~30-60 s to wake up. Fine for testing.
+services:
+  - type: web
+    name: video-player-backend
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: CORS_ORIGINS
+        value: "*"
